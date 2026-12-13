@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ek Kadam</title>
+<meta name="description" content="Turn any hard page into small steps you say out loud.">
+<meta name="theme-color" content="#F3EFE6">
+<!-- To add a link: copy one <li> with an <a class="item">, then change its href and its words.
+     To change a link: edit its href below. An item without a link yet is a <div class="item soon">, not a link. -->
+<style>
+@font-face{font-family:Fraunces;src:url(Fraunces-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:Lexend;src:url(Lexend-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Lexend;src:url(Lexend-Medium.woff2) format("woff2");font-weight:500;font-display:swap}
+:root{--bg:#F3EFE6;--ink:#1C2421;--soft:#525C57;--green:#1F5C4D;--deep:#17473B;--ochre:#CFAE7A;--line:#D6D0C4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Lexend,"Segoe UI",system-ui,sans-serif}
+main{max-width:480px;margin:0 auto;padding:40px 20px 32px}
+.brand{display:flex;align-items:center;gap:10px;font:600 25px/1.2 Fraunces,Georgia,serif;margin:0 0 28px}
+h1{font:600 32px/1.15 Fraunces,Georgia,serif;margin:0 0 10px;text-wrap:balance}
+p{margin:0;color:var(--soft)}
+ul{list-style:none;margin:28px 0;padding:0;display:grid;gap:12px}
+.item{display:flex;align-items:center;gap:14px;min-height:76px;padding:14px 18px;border:1px solid var(--line);border-radius:14px;background:#fff;color:var(--ink);text-decoration:none}
+.item b{display:block;font-weight:500;line-height:1.35}
+.item small{display:block;font-size:15px;line-height:1.45;color:var(--soft)}
+.item svg{flex:none}
+a.item:hover{border-color:var(--green)}
+a.main{background:var(--green);border-color:var(--green);color:#fff}
+a.main small{color:#E4EEEA}
+a.main:hover{background:var(--deep)}
+.soon{background:transparent;border-style:dashed}
+a:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.more a{color:var(--green);display:inline-block;padding:10px 0;text-underline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+  <p class="brand" style="color:var(--ink)"><svg width="30" height="30" viewBox="0 0 28 28" aria-hidden="true"><rect x="2" y="1" width="3" height="26" rx="1" fill="#CFAE7A"/><path d="M11 10h14M11 18h9" stroke="#1F5C4D" stroke-width="3" stroke-linecap="round" fill="none"/></svg>Ek Kadam</p>
+  <h1>Turn any hard page into small steps you say out loud.</h1>
+  <p>Built for autistic learners. Easier for everyone.</p>
+  <ul>
+    <li><a class="item main" href="https://ek-kadam-r3-681647512622.asia-south1.run.app">
+      <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 14h16M15 7l7 7-7 7"/></svg>
+      <span><b>Try the build</b><small>Open Ek Kadam in your browser</small></span></a></li>
+    <li><a class="item" href="https://youtu.be/V_sK3iH2MAA">
+      <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#1F5C4D" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="22" height="16" rx="3"/><path d="M12 10.5v7l5.5-3.5z"/></svg>
+      <span><b>Watch the pitch</b><small>The Ek Kadam pitch and demo on YouTube</small></span></a></li>
+    <li><div class="item soon">
+      <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="#1F5C4D" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M11 7h13M11 14h13M11 21h13M4.5 7h.01M4.5 14h.01M4.5 21h.01"/></svg>
+      <span><b>How to use it</b><small>Coming soon</small></span></div></li>
+  </ul>
+  <p class="more"><a href="https://forms.gle/PQAwXRELAmGRuoSy9">Tell us what you think</a></p>
+</main>
+</body>
+</html>
